@@ -28,6 +28,7 @@ The total supply is the quantity published on the project website and displayed 
 - Contract source on explorer: https://polygonscan.com/address/0x1BD47413Fc369Db320158A400eA2c3778Cd5541c#code
 - Token icon: https://vortexa-vtx-public-assets.vercel.app/vtx-token-logo-32.svg
 - X: https://x.com/VortexaVTX
+- Discord: https://discord.gg/EAQguYZAu
 - Contact: contato@vortexaofficial.com
 
 ## Documentation
