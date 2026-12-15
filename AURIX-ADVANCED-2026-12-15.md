@@ -29,6 +29,8 @@ Internal results: 48/48 integrated regression tests, 4/4 advanced live tests bef
 
 Institutional memory routes are restricted by default. These internal results are not an independent audit, general commercial availability, a performance guarantee, financial validation or regulatory authorization. Response quality, tenant isolation, licensing and load capacity remain under evaluation.
 
+Official Advanced release page: https://aurix.vortexaofficial.com/advanced
+
 Official project: https://vortexaofficial.com/
 
 Contact: contato@vortexaofficial.com
