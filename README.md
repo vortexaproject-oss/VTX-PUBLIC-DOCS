@@ -37,6 +37,7 @@ The total supply is the quantity published on the project website and displayed 
 - [Tokenomics and reserve policy](TOKENOMICS.md)
 - [Development roadmap](ROADMAP.md)
 - [Security and transparency](SECURITY.md)
+- [AURIX IA Advanced — technical update, December 15, 2026](AURIX-ADVANCED-2026-12-15.md)
 
 ## Scope
 
