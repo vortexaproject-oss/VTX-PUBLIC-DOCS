@@ -1,6 +1,6 @@
 # VORTEXA (VTX) — Public Documentation
 
-Official project documentation • December 14, 2026
+Official project documentation • December 22, 2026
 
 VORTEXA is a technology project focused on educational gaming, digital inclusion and artificial intelligence. VTX is an existing ERC-20 token on Polygon PoS. The project's stated distribution policy is free participation without a purchase requirement or a promise of financial returns.
 
@@ -33,7 +33,7 @@ The total supply is the quantity published on the project website and displayed 
 
 ## Documentation
 
-- [Whitepaper overview](WHITEPAPER.md)
+- [Whitepaper — version 1.0](WHITEPAPER.md)
 - [Tokenomics and reserve policy](TOKENOMICS.md)
 - [Development roadmap](ROADMAP.md)
 - [Security and transparency](SECURITY.md)
