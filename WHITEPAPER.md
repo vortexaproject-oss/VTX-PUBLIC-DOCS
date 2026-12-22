@@ -23,9 +23,16 @@ Digital tokens may have no market or monetary value. Smart contracts, wallets an
 - https://vortexaofficial.com/vtx.html
 - https://polygonscan.com/token/0x1BD47413Fc369Db320158A400eA2c3778Cd5541c
 
-## Governance and transparency
+## Founder and development structure
 
-Project inquiries and requests for verification of team information should be directed to contato@vortexaofficial.com. Named team biographies and independently verifiable professional profiles are not yet included in this edition. This publication does not imply approval by PolygonScan or any other third party.
+- **Cláudio Landin** — Founder and Technology Architect, VORTEXA TECHNOLOGY.
+- **AURIX** — artificial intelligence and technical orchestration.
+- **COLIBRI** — memory and knowledge architecture.
+- **AURIX FINTH** — financial technology infrastructure development.
+
+VORTEXA is an independent, founder-led initiative developed with AI-assisted engineering. The named software systems are not human team members. Institutional contact: contato@vortexaofficial.com. Independent professional profile verification remains pending.
+
+This publication does not imply third-party approval.
 
 ## Further documentation
 
