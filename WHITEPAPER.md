@@ -1,6 +1,6 @@
-# VORTEXA VTX — Whitepaper overview
+# VORTEXA VTX — Public whitepaper
 
-Version 0.1 • December 14, 2026 • Public informational draft
+Version 1.0 • December 22, 2026 • Public informational edition
 
 ## Purpose
 
@@ -22,3 +22,14 @@ Digital tokens may have no market or monetary value. Smart contracts, wallets an
 
 - https://vortexaofficial.com/vtx.html
 - https://polygonscan.com/token/0x1BD47413Fc369Db320158A400eA2c3778Cd5541c
+
+## Governance and transparency
+
+Project inquiries and requests for verification of team information should be directed to contato@vortexaofficial.com. Named team biographies and independently verifiable professional profiles are not yet included in this edition. This publication does not imply approval by PolygonScan or any other third party.
+
+## Further documentation
+
+- [Tokenomics and reserve policy](TOKENOMICS.md)
+- [Development roadmap](ROADMAP.md)
+- [Security and transparency](SECURITY.md)
+- [Official project resources](README.md)
