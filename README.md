@@ -31,6 +31,15 @@ The total supply is the quantity published on the project website and displayed 
 - Discord: https://discord.gg/EAQguYZAu
 - Contact: contato@vortexaofficial.com
 
+## Founder and development structure
+
+- **Cláudio Landin** — Founder and Technology Architect, VORTEXA TECHNOLOGY.
+- **AURIX** — artificial intelligence and technical orchestration.
+- **COLIBRI** — memory and knowledge architecture.
+- **AURIX FINTH** — financial technology infrastructure development.
+
+VORTEXA is an independent, founder-led initiative developed with AI-assisted engineering. The named software systems are not human team members. Institutional contact: contato@vortexaofficial.com. Independent professional profile verification remains pending.
+
 ## Documentation
 
 - [Whitepaper — version 1.0](WHITEPAPER.md)
